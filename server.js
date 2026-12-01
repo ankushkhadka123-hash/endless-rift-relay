@@ -1,12 +1,5 @@
 /**
- * Endless Rift - WebSocket Relay Server
- *
- * Routes Godot 4 MultiplayerPeerExtension binary packets and peer lifecycle
- * events between players in the same room.
- *
- * Binary packet wire format:
- *   Client -> Server: [int32LE targetPeer, uint8 mode, uint8 channel, ...payload]
- *   Server -> Client: [int32LE senderPeer, uint8 mode, uint8 channel, ...payload]
+as
  */
 
 const http = require('http');
