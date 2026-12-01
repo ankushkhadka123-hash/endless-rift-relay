@@ -27,7 +27,7 @@ const server = http.createServer((req, res) => {
     res.writeHead(200, { 'Content-Type': 'application/json' });
     res.end(JSON.stringify({
       status: 'ok',
-      service: 'Endless Rift Relay Server',
+      service: 'Endless Rift Relay Servers',
       active_rooms: rooms.size,
       time: new Date().toISOString()
     }));
@@ -220,5 +220,5 @@ function sendBinary(ws, buf) {
 }
 
 server.listen(PORT, () => {
-  console.log(`Endless Rift Relay Server listening on port ${PORT}`);
+  console.log(`Endless Rift Relay Server listening on ports ${PORT}`);
 });
